@@ -1,0 +1,63 @@
+html,
+body,
+#root {
+    height: 100%;
+    overflow: hidden;
+}
+body {
+    font-family: "Comic Relief", system-ui;
+    background-color: #fffcd8;
+    padding: 0;
+    margin: 0;
+}
+.emptyTasksBoard {
+    margin: auto;
+    padding: 20px 0;
+    font-size: 22px;
+    text-align: center;
+}
+.activeTasksBoard__task {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid rgba(58, 58, 58, 0.2);
+    border-radius: 20px;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+.activeTasksBoard__task h4 {
+    margin: 0;
+    flex: 1;
+    word-break: break-word;
+}
+.activeTasksBoard__task-img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+@media (max-width: 1440px) {
+    .emptyTasksBoard {
+        font-size: 18px;
+    }
+}
+@media (max-width: 1024px) {
+    .emptyTasksBoard {
+        font-size: 16px;
+    }
+}
+@media (max-width: 992px) {
+    .activeTasksBoard__task {
+        padding: 10px 15px;
+        gap: 10px;
+    }
+}
+@media (max-width: 480px) {
+    .activeTasksBoard__task {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .activeTasksBoard__task h4 {
+        width: 100%;
+    }
+}

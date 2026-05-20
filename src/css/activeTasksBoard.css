@@ -1,0 +1,164 @@
+html,
+body,
+#root {
+    height: 100%;
+    overflow: hidden;
+}
+body {
+    font-family: "Comic Relief", system-ui;
+    background-color: #fffcd8;
+    padding: 0;
+    margin: 0 2vw
+}
+.activeTasksBoard {
+    flex: 1;
+    padding: 10px;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box
+}
+.activeTasksBoard__header {
+    border: 1px solid rgba(255, 165, 0, 0.25);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(255, 165, 0, 0.1);
+    border-radius: 50px 50px 0 0;
+    padding: 10px 30px;
+    height: 80px;
+    box-sizing: border-box;
+}
+.activeTasksBoard__header__logo {
+    width: 30px;
+    height: auto;
+}
+.activeTasksBoard__header-h2 {
+    font-size: 24px;
+    margin: 0;
+
+
+}
+.activeTasksBoard__body {
+    border-radius: 0 0 50px 50px;
+    border: 1px solid rgba(255, 165, 0, 0.1);
+    padding: 20px 20px 30px 30px;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    box-sizing: border-box;
+    flex: 1;
+}
+.activeTasksBoard__body-wrapper {
+    overflow-y: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-right: 5px;
+    min-height: 0;
+}
+
+.activeTasksBoard__footer {
+    text-align: center;
+    padding-top: 15px;
+}
+
+.activeTasksBoard__footer h5 {
+    margin: 0;
+    color: #555;
+    font-weight: 500;
+}
+.emptyTasksBoard {
+    margin: auto;
+    padding: 20px 0;
+    font-size: 22px;
+    text-align: center;
+
+}
+
+.activeTasksBoard__task {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid rgba(58, 58, 58, 0.2);
+    border-radius: 20px;
+    padding: 15px 20px;
+    box-sizing: border-box;
+}
+
+.activeTasksBoard__task-img {
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width: 1440px) {
+    .emptyTasksBoard {
+        font-size: 18px;
+    }
+    .activeTasksBoard__header-h2 {
+        font-size: 18px;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 1024px) {
+    .activeTasksBoard__header {
+        height: 60px;
+        padding: 10px 20px;
+    }
+    .activeTasksBoard__body {
+        padding: 15px;
+    }
+    .emptyTasksBoard {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 992px) {
+    .activeTasksBoard__header {
+
+
+        height: 50px;
+    }
+    .activeTasksBoard__body {
+        padding: 10px;
+    }
+    .activeTasksBoard__task {
+
+        padding: 10px;
+        gap: 10px;
+    }
+    .activeTasksBoard__footer h5 {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .activeTasksBoard {
+        padding: 5px;
+        min-height: 50vh;
+    }
+    .activeTasksBoard__header {
+        border-radius: 20px 20px  0 0;
+
+    }
+    .activeTasksBoard__body {
+        border-radius: 0 0 20px 20px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .activeTasksBoard__header-h2 {
+        font-size: 16px;
+    }
+    .activeTasksBoard__header__logo {
+        width: 24px;
+    }
+    .activeTasksBoard__footer h5 {
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,194 @@
+.mainColumn {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-radius: 50px;
+    border: 1px solid #fff68c;
+    box-shadow: 10px 10px 3px rgba(255, 246, 140, 0.1);
+    height: 100%;
+    padding: 20px;
+    width: 25vw;
+    max-width: 300px;
+    box-sizing: border-box;
+}
+.mainColumn__header {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.mainColumn__header-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.mainColumn__img-list {
+    width: 40px;
+    height: 40px;
+}
+.mainColumn__img-sparkl {
+    width: 20px;
+    height: 20px;
+    align-self: flex-start;
+    padding-top: 10px;
+}
+.mainColumn__header-h1 {
+    color: #3A3A3A;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+.mainColumn__button-addTask {
+    width: 100%;
+    background-color: #784fc8;
+    border: 3px solid #42346c;
+    outline: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+    box-shadow: inset 2px 2px 12px rgba(0, 0, 0, 0.4);
+    box-sizing: border-box;
+}
+.mainColumn__button-addTask:hover {
+    background-color: #42346c;
+}
+.mainColumn__button-svg {
+    color: white;
+    background: transparent;
+}
+.mainColumn__categories {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+.mainColumn__categories-h {
+    color: #504c4c;
+    font-size: 24px;
+    margin: 20px 0 10px 0;
+}
+.mainColumn__button-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+    padding-bottom: 5px;
+    flex: 1;
+}
+.button-categories {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 12px;
+    border: 1px solid rgba(80, 76, 76, 0.1);
+    justify-content: space-between;
+    padding: 8px 15px;
+    color: #3A3A3A;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.button-categories__counter {
+    color: var(--item-color);
+    background-color: color-mix(in srgb, var(--item-color), transparent 90%);
+    padding: 2px 8px;
+    border-radius: 100px;
+    margin: 0;
+}
+.button-categories__img {
+    width: 30px;
+    height: 30px;
+}
+.mainColumn__bee {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    margin: 15px auto 0 auto;
+    display: block;
+}
+@media (max-width: 1440px) {
+    .mainColumn__header-h1 {
+        font-size: 24px;
+    }
+    .mainColumn__button-addTask {
+        font-size: 16px;
+    }
+}
+@media (max-width: 1150px) {
+    .mainColumn {
+        padding: 15px;
+    }
+    .mainColumn__header-h1 {
+        font-size: 20px;
+    }
+    .mainColumn__button-addTask {
+        font-size: 14px;
+    }
+    .button-categories {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+    .button-categories__img {
+        width: 25px;
+        height: 25px;
+    }
+}
+@media (max-width: 992px) {
+    .mainColumn__categories-h {
+        font-size: 18px;
+    }
+    .mainColumn__img-list {
+        width: 30px;
+        height: 30px;
+    }
+}
+@media (max-width: 768px) {
+    .mainColumn {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        border-radius: 20px;
+        padding: 15px;
+        flex-direction: column;
+    }
+    .mainColumn__header-wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+    .mainColumn__categories-h {
+        margin: 10px 0;
+        font-size: 16px;
+    }
+    .mainColumn__button-addTask {
+        width: auto;
+        padding: 10px 20px;
+    }
+    .mainColumn__button-categories {
+        flex-direction: row;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-bottom: 10px;
+    }
+    .button-categories {
+        white-space: nowrap;
+    }
+    .mainColumn__bee {
+        display: none;
+    }
+}
+@media (max-width: 480px) {
+    .mainColumn__header-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .mainColumn__button-addTask {
+        width: 100%;
+        font-size: 14px;
+    }
+}

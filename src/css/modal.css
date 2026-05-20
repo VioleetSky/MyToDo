@@ -1,0 +1,239 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+.modal {
+    background-color: #fffcd8;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    text-align: center;
+    box-sizing: border-box;
+}
+.modal__wrapper {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+.modal__formAddNewCategory {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.modal__formAddTask {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+.modal__formAddTask-wrapper {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.modal__btnClose {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    width: 32px;
+    height: 32px;
+}
+.modal__inputAddTask, .modal__inputAddNewCategory {
+    appearance: none;
+    outline: none;
+    border: 1px solid rgb(139, 128, 249);
+    padding: 10px 15px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 250px;
+    border-radius: 15px;
+    background-color: #fbfadf;
+    font-size: 16px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5);
+}
+.modal__inputAddTask:focus, .modal__inputAddNewCategory:focus {
+    box-shadow: 0 0 8px rgb(139, 128, 249);
+}
+.modal__btnAddTask, .modal__btnAddNewCategory {
+    border: 1px solid rgb(139, 128, 249);
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    box-shadow: inset 0 0 7px rgb(0, 0, 0);
+    background-color: #784fc8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+.modal__btnAddTask-disabled, .modal__btnAddNewCategory-disabled {
+    background-color: rgba(75, 75, 76, 0.5);
+    border: 1px solid rgb(139, 128, 249);
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    box-shadow: inset 0 0 7px rgb(0, 0, 0);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+.modal__btnAddTask:hover, .modal__btnAddNewCategory:hover {
+    box-shadow: inset 0 0 15px rgb(0, 0, 0);
+    background-color: #42346c;
+}
+.modal__listCategories {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 0 0 10px 0;
+    margin: 0;
+    width: 100%;
+    max-width: 450px;
+    max-height: 150px;
+    overflow-y: auto;
+    justify-content: center;
+}
+.modal__selectCategory {
+    background-color: color-mix(in srgb, var(--category-color), transparent 90%);
+    padding: 10px 15px;
+    border-radius: 15px;
+    border: 1px solid color-mix(in srgb, var(--category-color), transparent 50%);
+    cursor: pointer;
+    box-shadow: inset 0 0 2px rgb(0, 0, 0);
+    font-weight: 700;
+}
+.modal__selectCategory-active {
+    padding: 10px 15px;
+    border-radius: 25px;
+    background-color: color-mix(in srgb, var(--category-color), transparent 50%);
+    border: 1px solid color-mix(in srgb, var(--category-color), transparent 0%);
+    box-shadow: inset 0 0 8px rgb(0, 0, 0);
+    cursor: pointer;
+    font-weight: 700;
+}
+.modal__selectCategory:hover {
+    background-color: color-mix(in srgb, var(--category-color), transparent 50%);
+    box-shadow: inset 0 0 8px rgb(0, 0, 0);
+}
+.modal__inputColor {
+    appearance: none;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+.modal__inputColor::-webkit-color-swatch {
+    border: none;
+    border-radius: 12px;
+}
+.modal__inputColor::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+.modal__addNewCategory {
+    text-align: center;
+    width: 100%;
+}
+.modal__iconButton {
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid rgba(139, 128, 249, 0.5);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    width: 40px;
+    height: 40px;
+    box-sizing: border-box;
+}
+.modal__iconButton:hover, .iconSelect__button:hover {
+    box-shadow: inset 0 0 8px rgb(0, 0, 0);
+}
+.modal__iconImage {
+    max-width: 100%;
+    max-height: 100%;
+}
+.modal__iconList-wrapper {
+    position: relative;
+}
+.modal__iconsList {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 280px;
+    background: rgba(255, 254, 238, 0.95);
+    border-radius: 14px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    z-index: 100;
+}
+.iconSelect__button {
+    width: 35px;
+    height: 35px;
+    padding: 3px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iconSelect__button-image {
+    max-width: 100%;
+    max-height: 100%;
+}
+@media (max-width: 768px) {
+    .modal {
+        padding: 20px 15px;
+    }
+    .modal__wrapper {
+        gap: 30px;
+    }
+    .modal__formAddTask-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .modal__inputAddTask, .modal__inputAddNewCategory {
+        max-width: 100%;
+    }
+    .modal__btnAddTask, .modal__btnAddNewCategory,
+    .modal__btnAddTask-disabled, .modal__btnAddNewCategory-disabled {
+        width: 100%;
+    }
+    .modal__iconsList {
+        grid-template-columns: repeat(4, 1fr);
+        width: 200px;
+    }
+}
