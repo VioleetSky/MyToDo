@@ -1,14 +1,18 @@
 import {createSlice} from '@reduxjs/toolkit'
+import bag from '../../assets/icons/bag.png';
+import book from '../../assets/icons/book.png';
+import person from '../../assets/icons/person.png';
+import heart from '../../assets/icons/heart.png';
 
 const todosSlice=createSlice({
     name: 'todos',
     initialState: {
         todos: [],
         categories: [
-            {title:"Робота", icon: "../assets/icons/bag.png", id:"Робота", count: 0, color: "blue"},
-            {title:"Навчання", icon: "../assets/icons/book.png", id:"Навчання", count: 0,  color: "green"},
-            {title:"Особисте", icon: "../assets/icons/person.png", id:"Особисте", count:0,  color: "orange"},
-            {title:"Здоров'я", icon: "../assets/icons/heart.png", id:"Здоров'я", count:0, color: "red"},],
+            {title:"Робота", icon: `${bag}`, id:"Робота", count: 0, color: "blue"},
+            {title:"Навчання", icon: `${book}`, id:"Навчання", count: 0,  color: "green"},
+            {title:"Особисте", icon: `${person}`, id:"Особисте", count:0,  color: "orange"},
+            {title:"Здоров'я", icon: `${heart}`, id:"Здоров'я", count:0, color: "red"},],
     },
     reducers:{
         addTodo: (state, action) => {
